@@ -4,7 +4,7 @@
 [![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)](https://docs.microsoft.com/dotnet/csharp/)
 [![ML.NET](https://img.shields.io/badge/ML.NET-Machine%20Learning-30B1FF?style=flat)](https://dotnet.microsoft.com/apps/machinelearning-ai/ml-dotnet)
 [![Docker](https://img.shields.io/badge/Docker-SQL%20Server-2496ED?style=flat&logo=docker&logoColor=white)](https://www.docker.com/)
-[![Build & Validate](https://github.com/Juanma2004-ux/PronosticoClima/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/Juanma2004-ux/PronosticoClima/actions)
+[![Build & Validate](https://github.com/Juanma2004-ux/Pron-sticoClima/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/Juanma2004-ux/Pron-sticoClima/actions)
 
 Aplicación de escritorio desarrollada en **.NET 10 (Windows Forms)** que integra **Machine Learning con ML.NET (LightGBM)**, aprendizaje por refuerzo con retroalimentación humana (**RLHF**), visualización interactiva de series temporales y almacenamiento escalable en **Microsoft SQL Server (Docker)** a partir de datos meteorológicos abiertos de Andalucía (**RAIF 2002–2026**).
 
