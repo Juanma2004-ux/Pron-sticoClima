@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataroot xmlns:od="urn:schemas-microsoft-com:officedata" generated="2018-01-11T13:10:55">
+<Campos_Estaciones_OpenDATA>
+<Orden>1</Orden>
+<Campo>COD_EST</Campo>
+<Tipo>Texto(6)</Tipo>
+<Descripcion>0 Código de la estación de meteorológica</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>2</Orden>
+<Campo>FECHA</Campo>
+<Tipo>Fecha(8)</Tipo>
+<Descripcion>1 Fecha de los datos de este registro</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>3</Orden>
+<Campo>T_MAX</Campo>
+<Tipo>Simple(4)</Tipo>
+<Descripcion>2 Temperatura máxima (ºC)</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>4</Orden>
+<Campo>T_MED</Campo>
+<Tipo>Simple(4)</Tipo>
+<Descripcion>3 Temperatura media (ºC)</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>5</Orden>
+<Campo>T_MIN</Campo>
+<Tipo>Simple(4)</Tipo>
+<Descripcion>4 Temperatura mínima (ºC)</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>6</Orden>
+<Campo>H_R_MAX</Campo>
+<Tipo>Simple(4)</Tipo>
+<Descripcion>5 Humedad relativa máxima (%)</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>7</Orden>
+<Campo>H_R_MED</Campo>
+<Tipo>Simple(4)</Tipo>
+<Descripcion>6 Humedad relativa media (%)</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>8</Orden>
+<Campo>H_R_MIN</Campo>
+<Tipo>Simple(4)</Tipo>
+<Descripcion>7 Humedad relativa mínima (%)</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>9</Orden>
+<Campo>RADIACION</Campo>
+<Tipo>Simple(4)</Tipo>
+<Descripcion>8 Radicación media (w*h/m2)</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>10</Orden>
+<Campo>LLUVIA</Campo>
+<Tipo>Simple(4)</Tipo>
+<Descripcion>9 Lluvia total (mm)</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>11</Orden>
+<Campo>V_MAX</Campo>
+<Tipo>Simple(4)</Tipo>
+<Descripcion>14 Velocidad de viento máxima (Km/h)</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>12</Orden>
+<Campo>V_MED</Campo>
+<Tipo>Simple(4)</Tipo>
+<Descripcion>15 Velocidad de viento media (Km/h)</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>13</Orden>
+<Campo>V_MIN</Campo>
+<Tipo>Simple(4)</Tipo>
+<Descripcion>16 Velocidad de viento mínima (Km/h)</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>14</Orden>
+<Campo>CV1</Campo>
+<Tipo>Largo(4)</Tipo>
+<Descripcion>17 Minutos con dirección de viento en el primer cuadrante</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>15</Orden>
+<Campo>CV2</Campo>
+<Tipo>Largo(4)</Tipo>
+<Descripcion>18 Minutos con dirección de viento en el segundo cuadrante</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>16</Orden>
+<Campo>CV3</Campo>
+<Tipo>Largo(4)</Tipo>
+<Descripcion>19 Minutos con dirección de viento en el tercer cuadrante</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>17</Orden>
+<Campo>CV4</Campo>
+<Tipo>Largo(4)</Tipo>
+<Descripcion>20 Minutos con dirección de viento en el cuarto cuadrante</Descripcion>
+</Campos_Estaciones_OpenDATA>
+<Campos_Estaciones_OpenDATA>
+<Orden>18</Orden>
+<Campo>DIRECCION</Campo>
+<Tipo>Entero(2)</Tipo>
+<Descripcion>21 Dirección dominante del viento</Descripcion>
+</Campos_Estaciones_OpenDATA>
+</dataroot>
